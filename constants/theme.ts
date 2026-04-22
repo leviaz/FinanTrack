@@ -5,8 +5,9 @@
 
 import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+// Green-first palette for FinanTrack.
+const tintColorLight = '#16a34a'; // green-600
+const tintColorDark = '#34d399'; // emerald-400
 
 export const Colors = {
   light: {
